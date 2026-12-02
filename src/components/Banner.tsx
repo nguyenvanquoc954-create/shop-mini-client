@@ -4,7 +4,7 @@ export default function Banner() {
       <div className="banner">
         <div>
           <h2>Siêu sale cuối năm – Giảm đến 50%</h2>
-          <p>Hàng ngàn sản phẩm thời trang, điện tử, gia dụng đang chờ bạn.</p>
+          <p>Thời trang thể thao Nike, Adidas, Puma, Converse chính hãng đang chờ bạn.</p>
         </div>
         <button className="btn banner-btn">Mua ngay</button>
       </div>
