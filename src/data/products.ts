@@ -5,13 +5,14 @@ export type Product = {
   category: string;
   image: string;
   stock: number;
+  description?: string;
 };
 
 // Đổi đuôi ảnh tại đây nếu ảnh của bạn không phải .jpg (ví dụ ".png" hoặc ".webp")
 const IMAGE_EXT = ".jpg";
 
 // Ảnh nằm trong public/fileuploads/, tên ảnh trùng với tên sản phẩm
-const img = (name: string) => `public/fileuploads/${encodeURIComponent(name)}${IMAGE_EXT}`;
+const img = (name: string) => `/fileuploads/${encodeURIComponent(name)}${IMAGE_EXT}`;
 
 export const products: Product[] = [
   {
